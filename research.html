@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Floris van Dijk</title>
+<meta name="description" content="Research by Floris van Dijk: working papers with abstracts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Floris van Dijk</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="policy.html">Policy</a></li>
+        <li>
+          <span class="theme" role="group" aria-label="Colour theme">
+            <button type="button" data-theme="light" aria-pressed="false" title="Light">☀</button>
+            <button type="button" data-theme="dark" aria-pressed="false" title="Dark">☾</button>
+            <button type="button" data-theme="auto" aria-pressed="true" title="Follow system">Auto</button>
+          </span>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Research</h1>
+
+  <!--
+    TO ADD A PAPER: copy one <article class="paper"> ... </article> block and edit it.
+    Presentations: one <li> per venue, e.g.
+        <li>WFA (2026)</li>
+    To show the "Presented at" line, remove the comment markers around it.
+    Status badge after a title (optional): <span class="status">R&amp;R</span>
+    When something is published, add an <h2 id="publications">Publications</h2> section above Working papers.
+  -->
+
+  <h2 id="working-papers" class="row">Working papers <button type="button" class="toggle-all">Show all abstracts</button></h2>
+
+  <article class="paper" id="missing-data">
+    <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4897330" target="_blank" rel="noopener">The Missing Data Bias in Modern Fund Portfolio Data</a></h3>
+    <div class="links">
+      <button type="button" class="abs-btn" aria-expanded="false">Abstract</button>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4897330" target="_blank" rel="noopener">SSRN</a>
+    </div>
+    <div class="abstract-text">
+      <p>Commercial fund portfolio datasets lose observations selectively, and the observations they lose are economically informative ones. I document systematic patterns of missingness in these datasets and show that they can meaningfully bias empirical research. Leveraging exhaustive, confidential regulatory data, I introduce a simple decomposition framework that distinguishes absence along three dimensions: reporting participation, frequency, and consistency. Reporting frequency is largely driven by company-level policies and contributes little to bias, whereas inconsistent reporting (particularly short- and long-term dynamic gaps) generates economically significant distortions. These gaps are concentrated among young funds and periods of large flows and are not explained by changes in portfolio characteristics, indicating that strategic non-disclosure, while detectable, explains only a small share of the overall variation in portfolio data omissions. Re-examining prominent areas of mutual fund research, I show that excluding missing portfolios and non-reporting funds can meaningfully alter empirical conclusions. Simple filters and database merging can substantially mitigate these biases.</p>
+    </div>
+    <div class="presented"><span>Presented at:</span>
+      <ul>
+        <li>CREST PhD Seminar (2024)</li>
+        <li>8th HEC Paris Finance PhD Workshop (2024)</li>
+        <li>16th Annual Hedge Fund Research Conference (2025)</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="paper" id="lrisk">
+    <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7110978" target="_blank" rel="noopener">LRISK: Systemic Liquidity Risk in Mutual Funds</a></h3>
+    <p class="meta">with <a href="https://sites.google.com/view/tristanjourde/home" target="_blank" rel="noopener">Tristan Jourde</a> and Martin Saillard (Banque de France)</p>
+    <div class="links">
+      <button type="button" class="abs-btn" aria-expanded="false">Abstract</button>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7110978" target="_blank" rel="noopener">SSRN</a>
+    </div>
+    <div class="abstract-text">
+      <p>This paper introduces LRISK, a forward-looking measure of systemic liquidity risk in mutual funds that quantifies the aggregate price pressure on financial markets conditional on a systemic redemption shock. The model captures the mechanics of fire sale spillovers by integrating three amplification channels: flow commonality, portfolio similarity, and endogenous declines in asset liquidity. Tracing the evolution of systemic liquidity risk in U.S. corporate bond funds from 2011 to 2024, we validate the predictive capabilities of LRISK at the asset, fund, and aggregate levels. At the asset level, LRISK-implied price pressure drives the cross-section of corporate bond returns during the COVID-19 crisis. At the fund level, higher LRISK exposure translates into underperformance during redemption shocks and helps explain funds’ adoption of redemption in kind. At the aggregate level, LRISK serves as an early warning indicator, forecasting market distress up to two quarters ahead. Finally, a system-wide optimization exercise using the LRISK measure shows that a central planner could substantially reduce the spillovers generated by uncoordinated liquidations, suggesting that macroprudential tools can be designed to mitigate systemic liquidity risk.</p>
+    </div>
+    <div class="presented"><span>Presented at:</span>
+      <ul>
+        <li>Financial Risks International Forum (2026)</li>
+        <li>French Finance Association Conference (2026)</li>
+        <li>FMA European Conference (2026)</li>
+        <li class="scheduled">Paris December Finance Meeting (2026, scheduled)</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="paper" id="green-put">
+    <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5775428" target="_blank" rel="noopener">The ECB’s Green Put: From Cheap Talk to Priced Action</a></h3>
+    <p class="meta">with <a href="https://sites.google.com/site/urszulaszczerbowicz/" target="_blank" rel="noopener">Urszula Szczerbowicz</a> (SKEMA Business School) and <a href="https://sites.google.com/view/tristanjourde/home" target="_blank" rel="noopener">Tristan Jourde</a> (Banque de France)</p>
+    <div class="links">
+      <button type="button" class="abs-btn" aria-expanded="false">Abstract</button>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5775428" target="_blank" rel="noopener">SSRN</a>
+    </div>
+    <div class="abstract-text">
+      <p>Standard asset pricing theory predicts a carbon premium for high-emission firms, yet recent realized returns have shown the opposite. We show that the European Central Bank’s (ECB) communication acts as a green put, a systematic policy signal that has persistently penalized brown assets and limited the return premium they would otherwise have earned. To capture these shocks, we construct the Central Bank Climate and Nature Communication (CB-CNC) index, a novel high-frequency measure of ECB’s sustainability involvement from 1997 to 2025. Using a Large Language Model, the index distinguishes action-oriented communications from materiality-oriented ones and incorporates nature alongside climate. We find that only action-oriented climate communication, not materiality rhetoric, drive the repricing of brown firms in both equity and bond markets. A counterfactual analysis shows that the cumulative impact of this action-oriented discourse has effectively eliminated the brown premium, preventing high-emission companies from achieving a cumulative outperformance of approximately 25% relative to green assets since 2018.</p>
+    </div>
+    <div class="presented"><span>Presented at:</span>
+      <ul>
+        <li>Banque de France Climate Research Network Series (2025)</li>
+        <li>Paris Dauphine ARIA Conference (2025)</li>
+        <li>Frontiers of Factor Investing Conference (2026)</li>
+        <li>Third International Conference on the Climate-Macro-Finance Interface (2026)</li>
+        <li>Macroeconomic Implications of Climate-Related Risks Workshop (2026)</li>
+        <li>Women in Macro Workshop (2026)</li>
+        <li>4th Macroeconomic and Financial Aspects of Climate Change Conference (2026)</li>
+        <li class="scheduled">De Nederlandsche Bank Research Seminar (2026, scheduled)</li>
+      </ul>
+    </div>
+  </article>
+  <h2 id="work-in-progress">Work in progress</h2>
+
+  <article class="paper" id="fire-sales">
+    <h3>Revisiting the Contribution of Fire Sales to Financial Contagion</h3>
+    <p class="meta">with <a href="https://sites.google.com/view/thibautpiquard/home" target="_blank" rel="noopener">Thibaut Piquard</a>, Emilie da Silva, <a href="https://davidgaut.github.io/" target="_blank" rel="noopener">David Gauthier</a>, <a href="https://sites.google.com/view/jonas-heipertz/jonas-heipertz" target="_blank" rel="noopener">Jonas Heipertz</a>, Aymeric Schneider and Edith Stojanovic</p>
+    <div class="presented"><span>Presented at:</span>
+      <ul>
+        <li>Banque de France Research Seminar (2026)</li>
+      </ul>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Floris van Dijk</span>
+    <span>Last updated: December 2026</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
